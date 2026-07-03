@@ -18,3 +18,6 @@
 @media(max-width:600px){.solution-cards:before{inset:-35px -50px}.solution-cards:after{right:-10px}.choose-grid{gap:45px}.choose-image:before{inset:-8px -7px 0 0;border-width:4px}.review-card.second-card{display:none}.review-row{grid-template-columns:34px 1fr 34px}.review-row>button{display:block}.review-row>button svg{width:28px}.reveal-left,.reveal-right{transform:translateY(30px)}}
 @media(prefers-reduced-motion:reduce){.hero-animate>span,.hero-animate h1,.hero-animate .figma-outline-button,.figma-header,.orb,.solution-cards:after,.review-card{animation:none}.reveal{opacity:1;transform:none;transition:none}}
 body{overflow-x:hidden}.solution-cards:before{display:none}.solutions:before,.solutions:after{display:block;width:520px;height:650px;top:145px;border-color:rgba(255,255,255,.8)}.solutions:before{left:-390px}.solutions:after{right:-390px;bottom:auto}
+
+/* Figma corner treatments */
+.who-image>img{border-radius:18px}.who-image:before{border-radius:18px}.solution-cards article{border-radius:16px;overflow:hidden}.figma-contact form{border-radius:18px;overflow:hidden}.figma-contact input,.figma-contact textarea{border-radius:6px}.figma-contact form button{border-radius:6px}

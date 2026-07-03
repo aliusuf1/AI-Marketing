@@ -82,7 +82,7 @@ export default function Home() {
       <section className="figma-hero" id="home">
         <div className="hero-center hero-animate">
           <span>Your All-In-One Marketing Solutions Expert</span>
-          <h1>AI MARKETINGLABZ</h1>
+          <h1>AI MARKETING LABZ</h1>
           <a href="#contact" className="figma-outline-button">Let&apos;s Discuss <i /></a>
         </div>
       </section>
